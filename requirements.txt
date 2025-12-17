@@ -1,0 +1,15 @@
+# Core ML/DL
+tensorflow
+keras
+numpy
+pandas
+scikit-learn
+deap
+matplotlib>
+seaborn
+jupyter
+ipykernel
+tqdm
+
+
+
